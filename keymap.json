@@ -1,0 +1,27 @@
+[
+    {
+        "bindings": {
+            "ctrl-y": "editor::Paste",
+            "alt-w": ["workspace::SendKeystrokes", "cmd-c escape"],
+            "ctrl-w": ["workspace::SendKeystrokes", "cmd-x escape"],
+            "alt-x": "command_palette::Toggle"
+        }
+    },
+    {
+        "context": "(Editor && ( showing_completions || showing_code_actions ))",
+        "bindings": {
+            "alt-p": "editor::ContextMenuPrevious",
+            "alt-n": "editor::ContextMenuNext"
+        }
+    },
+    {
+        "context": "(Editor && mode==full)",
+        "bindings": {
+            "ctrl-x 1": "pane::JoinAll",
+            "ctrl-shift-space": ["workspace::SendKeystrokes", "alt-tab"],
+            "tab": "editor::AutoIndent",
+            "ctrl-alt-\\": ["workspace::SendKeystrokes", "tab ctrl-g"],
+            "ctrl-g": "editor::Cancel"
+        }
+    }
+]
